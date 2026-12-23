@@ -1,388 +1,406 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Md Sabbir Hossain | Google Ads Specialist</title>
+<title>MD SABBIR HOSSAIN | Google Ads Specialist</title>
 
 <style>
-
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
 }
 
 body{
-font-family:Arial, sans-serif;
-background:#080808;
-color:#fff;
-line-height:1.6;
+    background:#080808;
+    color:#fff;
+    font-family:Arial,sans-serif;
 }
 
 :root{
---yellow:#ffcc00;
---dark:#111;
---gray:#aaa;
+    --yellow:#ffcc00;
+    --card:#151515;
+    --gray:#aaa;
 }
 
 .container{
-width:85%;
-max-width:1250px;
-margin:auto;
+    width:88%;
+    max-width:1250px;
+    margin:auto;
 }
 
 header{
-position:sticky;
-top:0;
-z-index:1000;
-background:#090909;
-border-bottom:1px solid #222;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#080808;
+    border-bottom:1px solid #252525;
 }
 
 nav{
-height:80px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+    min-height:85px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
 }
 
 .logo{
-font-size:28px;
-font-weight:bold;
-color:var(--yellow);
+    color:var(--yellow);
+    font-size:23px;
+    font-weight:900;
+    letter-spacing:1px;
+    text-decoration:none;
 }
 
 nav ul{
-display:flex;
-gap:30px;
-list-style:none;
+    display:flex;
+    list-style:none;
+    gap:25px;
 }
 
 nav a{
-color:white;
-text-decoration:none;
-transition:.3s;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
 }
 
 nav a:hover{
-color:var(--yellow);
+    color:var(--yellow);
 }
 
-/* HERO */
+/* HOME */
 
 .hero{
-min-height:650px;
-display:flex;
-align-items:center;
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:#ffcc0010;
+    filter:blur(100px);
+    right:10%;
+    top:20%;
 }
 
 .hero-content{
-display:grid;
-grid-template-columns:1.2fr 1fr;
-align-items:center;
-gap:50px;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    align-items:center;
+    gap:50px;
+    position:relative;
 }
 
 .hero-text h4{
-color:var(--yellow);
-font-size:22px;
-margin-bottom:15px;
+    color:var(--yellow);
+    font-size:20px;
+    letter-spacing:3px;
+    margin-bottom:20px;
 }
 
 .hero-text h1{
-font-size:55px;
-line-height:1.2;
-margin-bottom:20px;
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:22px;
 }
 
 .hero-text h1 span{
-color:var(--yellow);
+    color:var(--yellow);
 }
 
 .hero-text p{
-color:#bbb;
-font-size:18px;
-max-width:650px;
-margin-bottom:30px;
+    color:#bbb;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
 }
 
 .btn{
-display:inline-block;
-background:var(--yellow);
-color:#000;
-padding:14px 28px;
-border-radius:8px;
-text-decoration:none;
-font-weight:bold;
-margin-right:12px;
-transition:.3s;
+    display:inline-block;
+    padding:15px 27px;
+    background:var(--yellow);
+    color:#000;
+    font-weight:bold;
+    text-decoration:none;
+    border-radius:7px;
+    margin:5px;
+    transition:.3s;
 }
 
 .btn:hover{
-background:white;
-transform:translateY(-4px);
+    background:#fff;
+    transform:translateY(-4px);
 }
 
 .profile{
-display:flex;
-justify-content:center;
+    display:flex;
+    justify-content:center;
 }
 
 .profile img{
-width:350px;
-height:420px;
-object-fit:cover;
-border-radius:25px;
-border:3px solid var(--yellow);
-box-shadow:0 0 45px #ffcc0040;
+    width:370px;
+    height:450px;
+    object-fit:cover;
+    border-radius:25px;
+    border:3px solid var(--yellow);
+    box-shadow:0 0 40px #ffcc0030;
 }
 
-/* SECTION */
+/* GENERAL */
 
 section{
-padding:90px 0;
+    padding:90px 0;
 }
 
 .section-title{
-text-align:center;
-font-size:38px;
-margin-bottom:15px;
+    font-size:38px;
+    text-align:center;
+    margin-bottom:15px;
 }
 
 .section-title span{
-color:var(--yellow);
+    color:var(--yellow);
 }
 
-.section-subtitle{
-text-align:center;
-color:var(--gray);
-margin-bottom:50px;
+.subtitle{
+    text-align:center;
+    color:var(--gray);
+    margin-bottom:45px;
 }
 
 /* ABOUT */
 
 .about-box{
-background:#141414;
-padding:40px;
-border-radius:15px;
-border:1px solid #292929;
+    background:var(--card);
+    padding:40px;
+    border:1px solid #292929;
+    border-radius:15px;
 }
 
 .about-box h3{
-color:var(--yellow);
-font-size:25px;
-margin-bottom:15px;
+    color:var(--yellow);
+    font-size:25px;
+    margin-bottom:15px;
 }
 
 .about-box p{
-color:#bbb;
-font-size:17px;
+    color:#bbb;
+    font-size:17px;
+    line-height:1.9;
 }
 
 /* SERVICES */
 
 .services-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
 }
 
 .service-card{
-background:#151515;
-border:1px solid #292929;
-padding:30px;
-border-radius:15px;
-transition:.3s;
-min-height:210px;
+    background:var(--card);
+    border:1px solid #292929;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
 }
 
 .service-card:hover{
-transform:translateY(-8px);
-border-color:var(--yellow);
+    border-color:var(--yellow);
+    transform:translateY(-7px);
+    box-shadow:0 10px 30px #ffcc0010;
 }
 
 .service-card .icon{
-font-size:35px;
-margin-bottom:15px;
+    font-size:35px;
+    margin-bottom:15px;
 }
 
 .service-card h3{
-color:var(--yellow);
-margin-bottom:12px;
+    color:var(--yellow);
+    margin-bottom:12px;
 }
 
 .service-card p{
-color:#aaa;
+    color:#aaa;
+    line-height:1.7;
 }
 
 /* PORTFOLIO */
 
 .portfolio-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
 }
 
 .portfolio-card{
-background:#171717;
-border:1px solid #292929;
-border-radius:15px;
-overflow:hidden;
-transition:.3s;
+    background:var(--card);
+    border:1px solid #292929;
+    border-radius:13px;
+    overflow:hidden;
+    transition:.3s;
 }
 
 .portfolio-card:hover{
-transform:translateY(-7px);
-border-color:var(--yellow);
+    border-color:var(--yellow);
+    transform:translateY(-6px);
 }
 
 .work-image{
-height:220px;
-background:linear-gradient(135deg,#202020,#343434);
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:20px;
-color:#888;
-border-bottom:1px solid #333;
+    height:230px;
+    background:linear-gradient(135deg,#222,#111);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#777;
+    overflow:hidden;
 }
 
 .work-image img{
-width:100%;
-height:100%;
-object-fit:cover;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
 }
 
 .portfolio-info{
-padding:22px;
+    padding:22px;
 }
 
 .portfolio-info h3{
-color:var(--yellow);
-margin-bottom:8px;
+    color:var(--yellow);
+    margin-bottom:10px;
 }
 
 .portfolio-info p{
-color:#aaa;
+    color:#aaa;
 }
 
 /* SKILLS */
 
 .skills-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
 }
 
 .skill{
-background:#171717;
-padding:25px;
-border-radius:10px;
-border-left:4px solid var(--yellow);
-font-weight:bold;
+    background:var(--card);
+    border-left:4px solid var(--yellow);
+    padding:23px;
+    border-radius:8px;
+    font-weight:bold;
 }
 
 /* CONTACT */
 
 .contact-box{
-background:#151515;
-border:1px solid #333;
-border-radius:15px;
-padding:40px;
-text-align:center;
+    background:var(--card);
+    border:1px solid #333;
+    padding:45px;
+    text-align:center;
+    border-radius:15px;
 }
 
 .contact-box h3{
-font-size:27px;
-color:var(--yellow);
-margin-bottom:15px;
+    color:var(--yellow);
+    font-size:28px;
+    margin-bottom:15px;
 }
 
 .contact-box p{
-color:#aaa;
-margin-bottom:25px;
+    color:#aaa;
+    margin-bottom:25px;
 }
 
 footer{
-background:#050505;
-text-align:center;
-padding:25px;
-color:#888;
-border-top:1px solid #222;
+    background:#050505;
+    text-align:center;
+    padding:30px;
+    color:#888;
+    border-top:1px solid #222;
 }
 
 footer span{
-color:var(--yellow);
+    color:var(--yellow);
 }
 
-/* MOBILE */
+/* RESPONSIVE */
 
 @media(max-width:850px){
 
-.container{
-width:92%;
-}
+    .container{
+        width:92%;
+    }
 
-nav{
-height:auto;
-padding:20px 0;
-flex-direction:column;
-gap:15px;
-}
+    nav{
+        flex-direction:column;
+        padding:20px 0;
+    }
 
-nav ul{
-gap:15px;
-flex-wrap:wrap;
-justify-content:center;
-}
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
 
-.hero-content{
-grid-template-columns:1fr;
-text-align:center;
-padding:60px 0;
-}
+    .hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+        padding:50px 0;
+    }
 
-.hero-text h1{
-font-size:38px;
-}
+    .profile{
+        order:-1;
+    }
 
-.profile{
-order:-1;
-}
+    .profile img{
+        width:280px;
+        height:340px;
+    }
 
-.profile img{
-width:260px;
-height:320px;
-}
+    .hero-text h1{
+        font-size:40px;
+    }
 
-.services-grid,
-.portfolio-grid,
-.skills-grid{
-grid-template-columns:1fr 1fr;
-}
-
+    .services-grid,
+    .portfolio-grid,
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
 }
 
 @media(max-width:550px){
 
-.services-grid,
-.portfolio-grid,
-.skills-grid{
-grid-template-columns:1fr;
-}
+    .services-grid,
+    .portfolio-grid,
+    .skills-grid{
+        grid-template-columns:1fr;
+    }
 
-.hero-text h1{
-font-size:32px;
-}
+    .hero-text h1{
+        font-size:33px;
+    }
 
-.section-title{
-font-size:30px;
-}
+    .section-title{
+        font-size:30px;
+    }
 
+    .logo{
+        font-size:19px;
+    }
 }
 
 </style>
@@ -390,11 +408,15 @@ font-size:30px;
 
 <body>
 
+<!-- HEADER -->
+
 <header>
 <div class="container">
 <nav>
 
-<div class="logo">SABBIR.</div>
+<a href="#home" class="logo">
+MD SABBIR HOSSAIN
+</a>
 
 <ul>
 <li><a href="#home">Home</a></li>
@@ -412,7 +434,6 @@ font-size:30px;
 <!-- HOME -->
 
 <section class="hero" id="home">
-
 <div class="container">
 
 <div class="hero-content">
@@ -422,22 +443,22 @@ font-size:30px;
 <h4>GOOGLE ADS SPECIALIST</h4>
 
 <h1>
-Hi, I'm <span>Md Sabbir Hossain</span>
+Hi, I'm <span>MD SABBIR HOSSAIN</span>
 </h1>
 
 <p>
-I help businesses reach their target customers through strategic Google Ads campaigns, conversion tracking and campaign optimization.
+I help businesses grow online through strategic Google Ads campaigns, targeted advertising, conversion tracking and campaign optimization.
 </p>
 
-<a href="#portfolio" class="btn">View My Work</a>
+<a href="#portfolio" class="btn">VIEW MY WORK</a>
 
-<a href="#contact" class="btn">Contact Me</a>
+<a href="#contact" class="btn">CONTACT ME</a>
 
 </div>
 
 <div class="profile">
 
-<img src="sabbir.jpg" alt="Md Sabbir Hossain">
+<img src="./sabbir.jpg" alt="MD SABBIR HOSSAIN">
 
 </div>
 
@@ -449,27 +470,25 @@ I help businesses reach their target customers through strategic Google Ads camp
 <!-- ABOUT -->
 
 <section id="about">
-
 <div class="container">
 
-<h2 class="section-title">About <span>Me</span></h2>
+<h2 class="section-title">ABOUT <span>ME</span></h2>
 
-<p class="section-subtitle">Get to know me</p>
+<p class="subtitle">Get to know me</p>
 
 <div class="about-box">
 
-<h3>I'm Md Sabbir Hossain</h3>
+<h3>MD SABBIR HOSSAIN</h3>
 
 <p>
-I am a Google Ads specialist focused on helping businesses grow online through effective advertising strategies.
+I am a Google Ads specialist passionate about helping businesses reach their target customers and grow online.
 
-I work with Google Ads campaign setup, keyword research, Search Ads, Display Ads, YouTube Ads, Shopping Ads, Performance Max campaigns, conversion tracking and campaign optimization.
+I focus on Google Ads campaign setup, keyword research, Search Ads, Display Ads, YouTube Ads, Shopping Ads, Performance Max, conversion tracking and campaign optimization.
 
-My goal is to help businesses reach the right audience and make better use of their advertising budget.
+My goal is to create effective advertising strategies that help businesses improve their online visibility and achieve their marketing objectives.
 </p>
 
 </div>
-
 </div>
 </section>
 
@@ -477,14 +496,11 @@ My goal is to help businesses reach the right audience and make better use of th
 <!-- SERVICES -->
 
 <section id="services">
-
 <div class="container">
 
-<h2 class="section-title">My <span>Services</span></h2>
+<h2 class="section-title">MY <span>SERVICES</span></h2>
 
-<p class="section-subtitle">
-Google Ads Services I Offer
-</p>
+<p class="subtitle">Professional Google Ads Services</p>
 
 <div class="services-grid">
 
@@ -497,25 +513,25 @@ Google Ads Services I Offer
 <div class="service-card">
 <div class="icon">📺</div>
 <h3>YouTube Ads</h3>
-<p>Video advertising campaign setup and audience targeting.</p>
+<p>Video campaign setup and audience targeting.</p>
 </div>
 
 <div class="service-card">
 <div class="icon">🛍️</div>
 <h3>Google Shopping Ads</h3>
-<p>Product advertising and Shopping campaign setup.</p>
+<p>Shopping campaign setup and product advertising.</p>
 </div>
 
 <div class="service-card">
 <div class="icon">🚀</div>
 <h3>Performance Max</h3>
-<p>Performance Max campaign setup and optimization.</p>
+<p>Performance Max campaign setup and management.</p>
 </div>
 
 <div class="service-card">
 <div class="icon">🖥️</div>
 <h3>Display Ads</h3>
-<p>Display campaign setup and audience targeting.</p>
+<p>Display advertising and audience targeting.</p>
 </div>
 
 <div class="service-card">
@@ -527,7 +543,7 @@ Google Ads Services I Offer
 <div class="service-card">
 <div class="icon">📊</div>
 <h3>Conversion Tracking</h3>
-<p>Conversion tracking configuration and testing.</p>
+<p>Conversion tracking setup and testing.</p>
 </div>
 
 <div class="service-card">
@@ -551,7 +567,7 @@ Google Ads Services I Offer
 <div class="service-card">
 <div class="icon">🔎</div>
 <h3>Google Ads Audit</h3>
-<p>Campaign review and improvement recommendations.</p>
+<p>Campaign review and improvement suggestions.</p>
 </div>
 
 <div class="service-card">
@@ -568,21 +584,18 @@ Google Ads Services I Offer
 <!-- PORTFOLIO -->
 
 <section id="portfolio">
-
 <div class="container">
 
-<h2 class="section-title">My <span>Portfolio</span></h2>
+<h2 class="section-title">MY <span>PORTFOLIO</span></h2>
 
-<p class="section-subtitle">
-My Google Ads Projects and Work Samples
+<p class="subtitle">
+Google Ads Projects, Campaigns and Work Samples
 </p>
 
 <div class="portfolio-grid">
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 01
-</div>
+<div class="work-image">Screenshot 01</div>
 <div class="portfolio-info">
 <h3>Google Search Ads</h3>
 <p>Search Campaign Setup</p>
@@ -590,9 +603,7 @@ Screenshot 01
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 02
-</div>
+<div class="work-image">Screenshot 02</div>
 <div class="portfolio-info">
 <h3>YouTube Ads</h3>
 <p>Video Campaign Setup</p>
@@ -600,9 +611,7 @@ Screenshot 02
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 03
-</div>
+<div class="work-image">Screenshot 03</div>
 <div class="portfolio-info">
 <h3>Performance Max</h3>
 <p>Campaign Configuration</p>
@@ -610,9 +619,7 @@ Screenshot 03
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 04
-</div>
+<div class="work-image">Screenshot 04</div>
 <div class="portfolio-info">
 <h3>Shopping Ads</h3>
 <p>Product Advertising</p>
@@ -620,9 +627,7 @@ Screenshot 04
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 05
-</div>
+<div class="work-image">Screenshot 05</div>
 <div class="portfolio-info">
 <h3>Conversion Tracking</h3>
 <p>Tracking Configuration</p>
@@ -630,9 +635,7 @@ Screenshot 05
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 06
-</div>
+<div class="work-image">Screenshot 06</div>
 <div class="portfolio-info">
 <h3>Google Analytics 4</h3>
 <p>Analytics Setup</p>
@@ -640,9 +643,7 @@ Screenshot 06
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 07
-</div>
+<div class="work-image">Screenshot 07</div>
 <div class="portfolio-info">
 <h3>Google Tag Manager</h3>
 <p>Tag Configuration</p>
@@ -650,9 +651,7 @@ Screenshot 07
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 08
-</div>
+<div class="work-image">Screenshot 08</div>
 <div class="portfolio-info">
 <h3>Google Ads Audit</h3>
 <p>Account Analysis</p>
@@ -660,12 +659,58 @@ Screenshot 08
 </div>
 
 <div class="portfolio-card">
-<div class="work-image">
-Screenshot 09
-</div>
+<div class="work-image">Screenshot 09</div>
 <div class="portfolio-info">
 <h3>Keyword Research</h3>
 <p>Keyword Planning</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 10</div>
+<div class="portfolio-info">
+<h3>Display Advertising</h3>
+<p>Display Campaign Setup</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 11</div>
+<div class="portfolio-info">
+<h3>Remarketing</h3>
+<p>Audience Strategy</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 12</div>
+<div class="portfolio-info">
+<h3>Campaign Optimization</h3>
+<p>Performance Analysis</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 13</div>
+<div class="portfolio-info">
+<h3>Ad Copywriting</h3>
+<p>Responsive Search Ads</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 14</div>
+<div class="portfolio-info">
+<h3>Audience Research</h3>
+<p>Target Audience Planning</p>
+</div>
+</div>
+
+<div class="portfolio-card">
+<div class="work-image">Screenshot 15</div>
+<div class="portfolio-info">
+<h3>Campaign Reporting</h3>
+<p>Performance Reporting</p>
 </div>
 </div>
 
@@ -677,19 +722,18 @@ Screenshot 09
 <!-- SKILLS -->
 
 <section id="skills">
-
 <div class="container">
 
-<h2 class="section-title">My <span>Skills</span></h2>
+<h2 class="section-title">MY <span>SKILLS</span></h2>
 
-<p class="section-subtitle">Google Advertising Expertise</p>
+<p class="subtitle">Google Advertising Expertise</p>
 
 <div class="skills-grid">
 
 <div class="skill">Google Search Ads</div>
 <div class="skill">Google Display Ads</div>
 <div class="skill">YouTube Advertising</div>
-<div class="skill">Shopping Campaigns</div>
+<div class="skill">Google Shopping Ads</div>
 <div class="skill">Performance Max</div>
 <div class="skill">Keyword Research</div>
 <div class="skill">Conversion Tracking</div>
@@ -704,14 +748,11 @@ Screenshot 09
 <!-- CONTACT -->
 
 <section id="contact">
-
 <div class="container">
 
-<h2 class="section-title">Contact <span>Me</span></h2>
+<h2 class="section-title">CONTACT <span>ME</span></h2>
 
-<p class="section-subtitle">
-Let's discuss your Google Ads project
-</p>
+<p class="subtitle">Let's discuss your next project</p>
 
 <div class="contact-box">
 
@@ -722,7 +763,7 @@ Let's work together to grow your business with Google Ads.
 </p>
 
 <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
-Email Me
+EMAIL ME
 </a>
 
 </div>
@@ -730,11 +771,12 @@ Email Me
 </section>
 
 
+<!-- FOOTER -->
+
 <footer>
 
 <p>
-© 2026 <span>Md Sabbir Hossain</span>.
-All Rights Reserved.
+© 2026 <span>MD SABBIR HOSSAIN</span>. All Rights Reserved.
 </p>
 
 <p>Google Ads Specialist</p>
@@ -743,3 +785,4 @@ All Rights Reserved.
 
 </body>
 </html>
+```
