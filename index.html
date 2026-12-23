@@ -6,351 +6,471 @@
 
 <title>Md Sabbir Hossain | Google Ads Specialist</title>
 
-<meta name="description" content="Md Sabbir Hossain - Google Ads Specialist. Google Search Ads, Display Ads, YouTube Ads, Performance Max and Conversion Tracking.">
-
 <style>
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-    scroll-behavior:smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
 
 body{
-    background:#080808;
-    color:white;
+font-family:Arial, sans-serif;
+background:#080808;
+color:#fff;
+line-height:1.6;
+}
+
+:root{
+--yellow:#ffcc00;
+--dark:#111;
+--gray:#aaa;
+}
+
+.container{
+width:85%;
+max-width:1250px;
+margin:auto;
 }
 
 header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:22px 8%;
-    background:#111;
-    position:sticky;
-    top:0;
-    z-index:100;
+position:sticky;
+top:0;
+z-index:1000;
+background:#090909;
+border-bottom:1px solid #222;
+}
+
+nav{
+height:80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
 .logo{
-    font-size:23px;
-    font-weight:bold;
-    color:#ffcf25;
+font-size:28px;
+font-weight:bold;
+color:var(--yellow);
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
 }
 
 nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:22px;
-    font-size:14px;
+color:white;
+text-decoration:none;
+transition:.3s;
 }
 
 nav a:hover{
-    color:#ffcf25;
+color:var(--yellow);
 }
+
+/* HERO */
 
 .hero{
-    min-height:650px;
-    padding:80px 8%;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:50px;
+min-height:650px;
+display:flex;
+align-items:center;
 }
 
-.hero-text{
-    max-width:600px;
+.hero-content{
+display:grid;
+grid-template-columns:1.2fr 1fr;
+align-items:center;
+gap:50px;
 }
 
 .hero-text h4{
-    color:#ffcf25;
-    font-size:18px;
-    margin-bottom:20px;
+color:var(--yellow);
+font-size:22px;
+margin-bottom:15px;
 }
 
 .hero-text h1{
-    font-size:55px;
-    line-height:1.2;
-    margin-bottom:20px;
+font-size:55px;
+line-height:1.2;
+margin-bottom:20px;
 }
 
 .hero-text h1 span{
-    color:#ffcf25;
+color:var(--yellow);
 }
 
 .hero-text p{
-    color:#bbb;
-    line-height:1.8;
-    font-size:17px;
-    margin-bottom:30px;
+color:#bbb;
+font-size:18px;
+max-width:650px;
+margin-bottom:30px;
 }
 
 .btn{
-    display:inline-block;
-    background:#ffcf25;
-    color:#000;
-    padding:15px 25px;
-    text-decoration:none;
-    font-weight:bold;
-    border-radius:6px;
-    margin-right:10px;
+display:inline-block;
+background:var(--yellow);
+color:#000;
+padding:14px 28px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+margin-right:12px;
+transition:.3s;
 }
 
 .btn:hover{
-    background:white;
+background:white;
+transform:translateY(-4px);
 }
 
-.hero-image{
-    width:420px;
-    max-width:100%;
+.profile{
+display:flex;
+justify-content:center;
 }
 
-.hero-image img{
-    width:100%;
-    border-radius:18px;
-    border:3px solid #ffcf25;
-    box-shadow:0 0 40px #ffcf2533;
+.profile img{
+width:350px;
+height:420px;
+object-fit:cover;
+border-radius:25px;
+border:3px solid var(--yellow);
+box-shadow:0 0 45px #ffcc0040;
 }
+
+/* SECTION */
 
 section{
-    padding:80px 8%;
+padding:90px 0;
 }
 
-.title{
-    text-align:center;
-    font-size:35px;
-    margin-bottom:45px;
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:15px;
 }
 
-.title span{
-    color:#ffcf25;
+.section-title span{
+color:var(--yellow);
 }
 
-.about{
-    background:#111;
-    text-align:center;
+.section-subtitle{
+text-align:center;
+color:var(--gray);
+margin-bottom:50px;
 }
 
-.about p{
-    max-width:850px;
-    margin:auto;
-    color:#bbb;
-    line-height:1.9;
-    font-size:17px;
+/* ABOUT */
+
+.about-box{
+background:#141414;
+padding:40px;
+border-radius:15px;
+border:1px solid #292929;
 }
+
+.about-box h3{
+color:var(--yellow);
+font-size:25px;
+margin-bottom:15px;
+}
+
+.about-box p{
+color:#bbb;
+font-size:17px;
+}
+
+/* SERVICES */
 
 .services-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:22px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
 }
 
 .service-card{
-    background:#151515;
-    padding:30px;
-    border:1px solid #292929;
-    border-radius:12px;
-    transition:.3s;
+background:#151515;
+border:1px solid #292929;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+min-height:210px;
 }
 
 .service-card:hover{
-    border-color:#ffcf25;
-    transform:translateY(-6px);
+transform:translateY(-8px);
+border-color:var(--yellow);
+}
+
+.service-card .icon{
+font-size:35px;
+margin-bottom:15px;
 }
 
 .service-card h3{
-    color:#ffcf25;
-    margin-bottom:15px;
+color:var(--yellow);
+margin-bottom:12px;
 }
 
 .service-card p{
-    color:#aaa;
-    line-height:1.7;
+color:#aaa;
 }
 
-.portfolio{
-    background:#111;
+/* PORTFOLIO */
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
 }
 
-.gallery{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:22px;
+.portfolio-card{
+background:#171717;
+border:1px solid #292929;
+border-radius:15px;
+overflow:hidden;
+transition:.3s;
 }
 
-.gallery-box{
-    background:#1b1b1b;
-    border:1px solid #333;
-    border-radius:10px;
-    overflow:hidden;
+.portfolio-card:hover{
+transform:translateY(-7px);
+border-color:var(--yellow);
 }
 
-.gallery-box img{
-    width:100%;
-    height:220px;
-    object-fit:cover;
-    display:block;
+.work-image{
+height:220px;
+background:linear-gradient(135deg,#202020,#343434);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:#888;
+border-bottom:1px solid #333;
 }
 
-.gallery-box h3{
-    padding:18px;
-    color:#ffcf25;
-    font-size:16px;
+.work-image img{
+width:100%;
+height:100%;
+object-fit:cover;
 }
 
-.gallery-box p{
-    padding:0 18px 18px;
-    color:#aaa;
-    font-size:13px;
+.portfolio-info{
+padding:22px;
 }
 
-.case-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:25px;
+.portfolio-info h3{
+color:var(--yellow);
+margin-bottom:8px;
 }
 
-.case-card{
-    background:#151515;
-    padding:30px;
-    border-radius:12px;
-    border-left:4px solid #ffcf25;
+.portfolio-info p{
+color:#aaa;
 }
 
-.case-card h3{
-    color:#ffcf25;
-    margin-bottom:15px;
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
 }
 
-.case-card p{
-    color:#bbb;
-    line-height:1.8;
+.skill{
+background:#171717;
+padding:25px;
+border-radius:10px;
+border-left:4px solid var(--yellow);
+font-weight:bold;
 }
 
-.contact{
-    background:#111;
-    text-align:center;
+/* CONTACT */
+
+.contact-box{
+background:#151515;
+border:1px solid #333;
+border-radius:15px;
+padding:40px;
+text-align:center;
 }
 
-.contact p{
-    color:#bbb;
-    margin:20px 0;
+.contact-box h3{
+font-size:27px;
+color:var(--yellow);
+margin-bottom:15px;
+}
+
+.contact-box p{
+color:#aaa;
+margin-bottom:25px;
 }
 
 footer{
-    padding:30px;
-    text-align:center;
-    color:#888;
-    background:#050505;
+background:#050505;
+text-align:center;
+padding:25px;
+color:#888;
+border-top:1px solid #222;
 }
+
+footer span{
+color:var(--yellow);
+}
+
+/* MOBILE */
 
 @media(max-width:850px){
 
-    header{
-        flex-direction:column;
-        gap:20px;
-    }
-
-    nav{
-        text-align:center;
-        line-height:2.5;
-    }
-
-    nav a{
-        margin:8px;
-    }
-
-    .hero{
-        flex-direction:column;
-        text-align:center;
-    }
-
-    .hero-text h1{
-        font-size:38px;
-    }
-
-    .services-grid,
-    .gallery,
-    .case-grid{
-        grid-template-columns:1fr;
-    }
-
-    .hero-image{
-        width:350px;
-    }
+.container{
+width:92%;
 }
+
+nav{
+height:auto;
+padding:20px 0;
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content{
+grid-template-columns:1fr;
+text-align:center;
+padding:60px 0;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+.profile{
+order:-1;
+}
+
+.profile img{
+width:260px;
+height:320px;
+}
+
+.services-grid,
+.portfolio-grid,
+.skills-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:550px){
+
+.services-grid,
+.portfolio-grid,
+.skills-grid{
+grid-template-columns:1fr;
+}
+
+.hero-text h1{
+font-size:32px;
+}
+
+.section-title{
+font-size:30px;
+}
+
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-    <div class="logo">SABBIR.</div>
+<div class="container">
+<nav>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="logo">SABBIR.</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</div>
 </header>
+
 
 <!-- HOME -->
 
 <section class="hero" id="home">
 
-    <div class="hero-text">
+<div class="container">
 
-        <h4>GOOGLE ADS SPECIALIST</h4>
+<div class="hero-content">
 
-        <h1>
-            Hi, I'm <span>Md Sabbir Hossain</span>
-        </h1>
+<div class="hero-text">
 
-        <p>
-            I help businesses reach their target customers
-            through strategic Google Ads campaigns,
-            conversion tracking and campaign optimization.
-        </p>
+<h4>GOOGLE ADS SPECIALIST</h4>
 
-        <a href="#portfolio" class="btn">View My Work</a>
+<h1>
+Hi, I'm <span>Md Sabbir Hossain</span>
+</h1>
 
-        <a href="#contact" class="btn">Contact Me</a>
+<p>
+I help businesses reach their target customers through strategic Google Ads campaigns, conversion tracking and campaign optimization.
+</p>
 
-    </div>
+<a href="#portfolio" class="btn">View My Work</a>
 
-    <div class="hero-image">
+<a href="#contact" class="btn">Contact Me</a>
 
-        <!-- নিজের ছবির ফাইলের নাম profile.webp রাখবে -->
+</div>
 
-        <img src="profile.webp" alt="Md Sabbir Hossain">
+<div class="profile">
 
-    </div>
+<img src="sabbir.jpg" alt="Md Sabbir Hossain">
 
+</div>
+
+</div>
+</div>
 </section>
 
 
 <!-- ABOUT -->
 
-<section class="about" id="about">
+<section id="about">
 
-    <h2 class="title">About <span>Me</span></h2>
+<div class="container">
 
-    <p>
-        Hello! I'm Md Sabbir Hossain, a Google Ads
-        enthusiast focused on helping businesses grow
-        through effective digital advertising.
+<h2 class="section-title">About <span>Me</span></h2>
 
-        My focus includes campaign setup, keyword research,
-        audience targeting, conversion tracking and
-        performance optimization.
+<p class="section-subtitle">Get to know me</p>
 
-        My goal is to help businesses make better
-        advertising decisions.
-    </p>
+<div class="about-box">
 
+<h3>I'm Md Sabbir Hossain</h3>
+
+<p>
+I am a Google Ads specialist focused on helping businesses grow online through effective advertising strategies.
+
+I work with Google Ads campaign setup, keyword research, Search Ads, Display Ads, YouTube Ads, Shopping Ads, Performance Max campaigns, conversion tracking and campaign optimization.
+
+My goal is to help businesses reach the right audience and make better use of their advertising budget.
+</p>
+
+</div>
+
+</div>
 </section>
 
 
@@ -358,226 +478,266 @@ footer{
 
 <section id="services">
 
-    <h2 class="title">My <span>Google Ads Services</span></h2>
+<div class="container">
 
-    <div class="services-grid">
+<h2 class="section-title">My <span>Services</span></h2>
 
-        <div class="service-card">
-            <h3>Google Search Ads</h3>
-            <p>Search campaign setup, keyword targeting and ad copy.</p>
-        </div>
+<p class="section-subtitle">
+Google Ads Services I Offer
+</p>
 
-        <div class="service-card">
-            <h3>Google Display Ads</h3>
-            <p>Display campaign setup and audience targeting.</p>
-        </div>
+<div class="services-grid">
 
-        <div class="service-card">
-            <h3>YouTube Ads</h3>
-            <p>YouTube video advertising campaign setup.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🔍</div>
+<h3>Google Search Ads</h3>
+<p>Search campaign setup, keyword targeting and ad creation.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Shopping Ads</h3>
-            <p>Product advertising and Merchant Center setup.</p>
-        </div>
+<div class="service-card">
+<div class="icon">📺</div>
+<h3>YouTube Ads</h3>
+<p>Video advertising campaign setup and audience targeting.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Performance Max</h3>
-            <p>Performance Max campaign setup and management.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🛍️</div>
+<h3>Google Shopping Ads</h3>
+<p>Product advertising and Shopping campaign setup.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Local Services Ads</h3>
-            <p>Local service advertising support and setup.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🚀</div>
+<h3>Performance Max</h3>
+<p>Performance Max campaign setup and optimization.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Keyword Research</h3>
-            <p>Keyword selection and search intent research.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🖥️</div>
+<h3>Display Ads</h3>
+<p>Display campaign setup and audience targeting.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Conversion Tracking</h3>
-            <p>Conversion tracking configuration and testing.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🎯</div>
+<h3>Remarketing Ads</h3>
+<p>Reconnect with previous website visitors.</p>
+</div>
 
-        <div class="service-card">
-            <h3>GA4 & GTM</h3>
-            <p>Google Analytics 4 and Tag Manager setup.</p>
-        </div>
+<div class="service-card">
+<div class="icon">📊</div>
+<h3>Conversion Tracking</h3>
+<p>Conversion tracking configuration and testing.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Remarketing Ads</h3>
-            <p>Remarketing audience and campaign setup.</p>
-        </div>
+<div class="service-card">
+<div class="icon">📈</div>
+<h3>Google Analytics 4</h3>
+<p>GA4 setup and advertising data analysis.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Campaign Optimization</h3>
-            <p>Campaign monitoring and optimization.</p>
-        </div>
+<div class="service-card">
+<div class="icon">⚙️</div>
+<h3>Google Tag Manager</h3>
+<p>Tag configuration and tracking implementation.</p>
+</div>
 
-        <div class="service-card">
-            <h3>Ads Reporting</h3>
-            <p>Campaign performance reporting and analysis.</p>
-        </div>
+<div class="service-card">
+<div class="icon">🔑</div>
+<h3>Keyword Research</h3>
+<p>Keyword research and search intent analysis.</p>
+</div>
 
-    </div>
+<div class="service-card">
+<div class="icon">🔎</div>
+<h3>Google Ads Audit</h3>
+<p>Campaign review and improvement recommendations.</p>
+</div>
 
+<div class="service-card">
+<div class="icon">📉</div>
+<h3>Campaign Optimization</h3>
+<p>Campaign monitoring and performance improvement.</p>
+</div>
+
+</div>
+</div>
 </section>
 
 
 <!-- PORTFOLIO -->
 
-<section class="portfolio" id="portfolio">
+<section id="portfolio">
 
-    <h2 class="title">My <span>Portfolio</span></h2>
+<div class="container">
 
-    <div class="gallery">
+<h2 class="section-title">My <span>Portfolio</span></h2>
 
-        <!-- Screenshot 01 -->
-        <div class="gallery-box">
-            <img src="images/work1.jpg" alt="Google Search Ads">
-            <h3>Google Search Ads</h3>
-            <p>Campaign Setup & Management</p>
-        </div>
+<p class="section-subtitle">
+My Google Ads Projects and Work Samples
+</p>
 
-        <!-- Screenshot 02 -->
-        <div class="gallery-box">
-            <img src="images/work2.jpg" alt="Keyword Research">
-            <h3>Keyword Research</h3>
-            <p>Keyword Planning</p>
-        </div>
+<div class="portfolio-grid">
 
-        <!-- Screenshot 03 -->
-        <div class="gallery-box">
-            <img src="images/work3.jpg" alt="Google Display Ads">
-            <h3>Google Display Ads</h3>
-            <p>Display Campaign</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 01
+</div>
+<div class="portfolio-info">
+<h3>Google Search Ads</h3>
+<p>Search Campaign Setup</p>
+</div>
+</div>
 
-        <!-- Screenshot 04 -->
-        <div class="gallery-box">
-            <img src="images/work4.jpg" alt="YouTube Ads">
-            <h3>YouTube Ads</h3>
-            <p>Video Campaign Setup</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 02
+</div>
+<div class="portfolio-info">
+<h3>YouTube Ads</h3>
+<p>Video Campaign Setup</p>
+</div>
+</div>
 
-        <!-- Screenshot 05 -->
-        <div class="gallery-box">
-            <img src="images/work5.jpg" alt="Performance Max">
-            <h3>Performance Max</h3>
-            <p>Campaign Setup</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 03
+</div>
+<div class="portfolio-info">
+<h3>Performance Max</h3>
+<p>Campaign Configuration</p>
+</div>
+</div>
 
-        <!-- Screenshot 06 -->
-        <div class="gallery-box">
-            <img src="images/work6.jpg" alt="Shopping Ads">
-            <h3>Shopping Ads</h3>
-            <p>Product Advertising</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 04
+</div>
+<div class="portfolio-info">
+<h3>Shopping Ads</h3>
+<p>Product Advertising</p>
+</div>
+</div>
 
-        <!-- Screenshot 07 -->
-        <div class="gallery-box">
-            <img src="images/work7.jpg" alt="Conversion Tracking">
-            <h3>Conversion Tracking</h3>
-            <p>Tracking Configuration</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 05
+</div>
+<div class="portfolio-info">
+<h3>Conversion Tracking</h3>
+<p>Tracking Configuration</p>
+</div>
+</div>
 
-        <!-- Screenshot 08 -->
-        <div class="gallery-box">
-            <img src="images/work8.jpg" alt="Google Analytics">
-            <h3>Google Analytics 4</h3>
-            <p>Analytics Setup</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 06
+</div>
+<div class="portfolio-info">
+<h3>Google Analytics 4</h3>
+<p>Analytics Setup</p>
+</div>
+</div>
 
-        <!-- Screenshot 09 -->
-        <div class="gallery-box">
-            <img src="images/work9.jpg" alt="Google Tag Manager">
-            <h3>Google Tag Manager</h3>
-            <p>Tag Configuration</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 07
+</div>
+<div class="portfolio-info">
+<h3>Google Tag Manager</h3>
+<p>Tag Configuration</p>
+</div>
+</div>
 
-        <!-- Screenshot 10 -->
-        <div class="gallery-box">
-            <img src="images/work10.jpg" alt="Remarketing">
-            <h3>Remarketing</h3>
-            <p>Audience Targeting</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 08
+</div>
+<div class="portfolio-info">
+<h3>Google Ads Audit</h3>
+<p>Account Analysis</p>
+</div>
+</div>
 
-        <!-- Screenshot 11 -->
-        <div class="gallery-box">
-            <img src="images/work11.jpg" alt="Campaign Optimization">
-            <h3>Campaign Optimization</h3>
-            <p>Campaign Analysis</p>
-        </div>
+<div class="portfolio-card">
+<div class="work-image">
+Screenshot 09
+</div>
+<div class="portfolio-info">
+<h3>Keyword Research</h3>
+<p>Keyword Planning</p>
+</div>
+</div>
 
-        <!-- Screenshot 12 -->
-        <div class="gallery-box">
-            <img src="images/work12.jpg" alt="Ads Reporting">
-            <h3>Google Ads Reports</h3>
-            <p>Performance Reporting</p>
-        </div>
-
-    </div>
-
+</div>
+</div>
 </section>
 
 
-<!-- CASE STUDIES -->
+<!-- SKILLS -->
 
-<section id="case-studies">
+<section id="skills">
 
-    <h2 class="title">My <span>Case Studies</span></h2>
+<div class="container">
 
-    <div class="case-grid">
+<h2 class="section-title">My <span>Skills</span></h2>
 
-        <div class="case-card">
-            <h3>Google Search Campaign</h3>
-            <p>
-                Campaign planning, keyword research,
-                ad copy creation and campaign structure.
-            </p>
-        </div>
+<p class="section-subtitle">Google Advertising Expertise</p>
 
-        <div class="case-card">
-            <h3>Conversion Tracking Project</h3>
-            <p>
-                Google Tag Manager, GA4 and
-                conversion tracking configuration.
-            </p>
-        </div>
+<div class="skills-grid">
 
-    </div>
+<div class="skill">Google Search Ads</div>
+<div class="skill">Google Display Ads</div>
+<div class="skill">YouTube Advertising</div>
+<div class="skill">Shopping Campaigns</div>
+<div class="skill">Performance Max</div>
+<div class="skill">Keyword Research</div>
+<div class="skill">Conversion Tracking</div>
+<div class="skill">Google Analytics 4</div>
+<div class="skill">Google Tag Manager</div>
 
+</div>
+</div>
 </section>
 
 
 <!-- CONTACT -->
 
-<section class="contact" id="contact">
+<section id="contact">
 
-    <h2 class="title">Let's <span>Work Together</span></h2>
+<div class="container">
 
-    <p>
-        Have a project in mind? Let's discuss
-        how Google Ads can support your business.
-    </p>
+<h2 class="section-title">Contact <span>Me</span></h2>
 
-    <!-- এখানে নিজের Email বসাবে -->
+<p class="section-subtitle">
+Let's discuss your Google Ads project
+</p>
 
-    <a href="mailto:your-email@example.com" class="btn">
-        Email Me
-    </a>
+<div class="contact-box">
 
+<h3>Have a Project in Mind?</h3>
+
+<p>
+Let's work together to grow your business with Google Ads.
+</p>
+
+<a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
+Email Me
+</a>
+
+</div>
+</div>
 </section>
 
 
 <footer>
 
-    <p>© 2026 Md Sabbir Hossain. All Rights Reserved.</p>
+<p>
+© 2026 <span>Md Sabbir Hossain</span>.
+All Rights Reserved.
+</p>
 
-    <p>Google Ads Specialist</p>
+<p>Google Ads Specialist</p>
 
 </footer>
 
